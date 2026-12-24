@@ -15,7 +15,7 @@ export type BusinessNavItem = NavItem & { meta: string };
 
 /** Sister businesses in the DS Global Ventures group — the "Our Other Businesses" menu */
 export const businessNav: BusinessNavItem[] = [
-  { label: "DS Construction", href: "/ds-construction", meta: "Premium & government construction" },
+  { label: "DS Developers", href: "/ds-developers", meta: "Premium & government developers" },
 ];
 
 export const mainNav: (NavItem & { children?: "products" | "businesses" })[] = [
@@ -27,7 +27,7 @@ export const mainNav: (NavItem & { children?: "products" | "businesses" })[] = [
   { label: "Quality", href: "/quality" },
   { label: "Chemical Prices", href: "/chemical-prices" },
   { label: "Blog", href: "/blog" },
-  { label: "Our Other Businesses", href: "/ds-construction", children: "businesses" },
+  { label: "Our Other Businesses", href: "/ds-developers", children: "businesses" },
   { label: "Contact", href: "/contact" },
 ];
 

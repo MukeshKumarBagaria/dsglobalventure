@@ -19,7 +19,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     { path: "/quality", priority: 0.7, changeFrequency: "yearly" },
     { path: "/contact", priority: 0.8, changeFrequency: "yearly" },
     { path: "/blog", priority: 0.7, changeFrequency: "monthly" },
-    { path: "/ds-construction", priority: 0.7, changeFrequency: "monthly" },
+    { path: "/ds-developers", priority: 0.7, changeFrequency: "monthly" },
     { path: "/chemical-prices", priority: 0.8, changeFrequency: "daily" },
     { path: "/privacy-policy", priority: 0.2, changeFrequency: "yearly" },
     { path: "/terms-and-conditions", priority: 0.2, changeFrequency: "yearly" },

@@ -23,8 +23,12 @@ const nextConfig: NextConfig = {
     qualities: [70, 75, 85],
   },
   async redirects() {
-    // the admin area has one tool for now
-    return [{ source: "/admin", destination: "/admin/prices", permanent: false }];
+    return [
+      // the admin area has one tool for now
+      { source: "/admin", destination: "/admin/prices", permanent: false },
+      // the page was renamed to DS Developers — keep old links working
+      { source: "/ds-construction", destination: "/ds-developers", permanent: true },
+    ];
   },
   async headers() {
     return [

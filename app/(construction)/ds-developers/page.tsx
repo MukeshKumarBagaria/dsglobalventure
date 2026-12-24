@@ -26,32 +26,32 @@ import { images } from "@/lib/images";
 import { absoluteUrl, mailLink, site, telLink, whatsappLink } from "@/lib/site";
 import { jsonLd } from "@/lib/utils";
 
-const title = "DS Construction | Premium & Government Construction";
+const title = "DS Developers | Premium & Government Developers";
 
 const metaDescription =
-  "DS Construction delivers design-build, civil and finishing works for premium private clients and government departments, built to the approved specification.";
+  "DS Developers deliver design-build, civil and finishing works for premium private clients and government departments, built to the approved specification.";
 
 export const metadata: Metadata = {
   title: { absolute: title },
   description: metaDescription,
-  alternates: { canonical: "/ds-construction" },
-  openGraph: { title, description: metaDescription, url: absoluteUrl("/ds-construction"), siteName: construction.name, images: ogImages },
+  alternates: { canonical: "/ds-developers" },
+  openGraph: { title, description: metaDescription, url: absoluteUrl("/ds-developers"), siteName: construction.name, images: ogImages },
   twitter: { card: "summary_large_image", title, description: metaDescription },
 };
 
 const d = (delay: number) => ({ "--d": `${delay}s` }) as CSSProperties;
 const roman = ["I", "II", "III", "IV", "V"];
-const whatsapp = whatsappLink("Hello DS Construction, I would like to discuss a construction project.");
+const whatsapp = whatsappLink("Hello DS Developers, I would like to discuss a development project.");
 const highlightIcons: Record<HighlightIcon, typeof Award> = { award: Award, layers: Layers, shield: ShieldCheck, hardhat: HardHat };
 
 export default function ConstructionPage() {
   const schema = {
     "@context": "https://schema.org",
     "@type": "GeneralContractor",
-    "@id": absoluteUrl("/ds-construction#organization"),
+    "@id": absoluteUrl("/ds-developers#organization"),
     name: construction.name,
     description: construction.description,
-    url: absoluteUrl("/ds-construction"),
+    url: absoluteUrl("/ds-developers"),
     telephone: site.contact.phoneE164,
     email: site.contact.email,
     areaServed: "IN",
@@ -317,7 +317,7 @@ export default function ConstructionPage() {
                 <p>
                   Precision is not a finish applied at the end. <em className="dsc-gold-text">It is how every project begins.</em>
                 </p>
-                <footer className="dsc-label mt-8">— The DS Construction way</footer>
+                <footer className="dsc-label mt-8">— The DS Developers way</footer>
               </blockquote>
             </Reveal>
           </div>
@@ -344,7 +344,7 @@ export default function ConstructionPage() {
                   { href: telLink(), icon: <Phone className="size-5" />, label: "Call", value: site.contact.phoneDisplay },
                   { href: whatsapp, icon: <WhatsAppIcon className="size-5" />, label: "WhatsApp", value: site.contact.whatsappDisplay, external: true },
                   {
-                    href: mailLink("Construction enquiry — DS Construction"),
+                    href: mailLink("Project enquiry — DS Developers"),
                     icon: <Mail className="size-5" />,
                     label: "Email",
                     value: site.contact.email,
@@ -402,7 +402,7 @@ export default function ConstructionPage() {
               <span aria-hidden className="dsc-mark">
                 DS
               </span>
-              <span className="dsc-serif text-[1.6rem] text-white!">DS Construction</span>
+              <span className="dsc-serif text-[1.6rem] text-white!">DS Developers</span>
             </div>
             <p className="mt-5 max-w-sm leading-relaxed">{construction.tagline}</p>
             <p className="mt-4 text-sm">
@@ -413,7 +413,7 @@ export default function ConstructionPage() {
               .
             </p>
           </div>
-          <nav aria-label="DS Construction footer" className="md:col-span-3">
+          <nav aria-label="DS Developers footer" className="md:col-span-3">
             <ul className="space-y-3 text-sm">
               {constructionNav.map((l) => (
                 <li key={l.href}>
@@ -428,7 +428,7 @@ export default function ConstructionPage() {
             <a href={telLink()} className="block transition-colors hover:text-[var(--dsc-gold)]">
               {site.contact.phoneDisplay}
             </a>
-            <a href={mailLink("Construction enquiry — DS Construction")} className="block transition-colors hover:text-[var(--dsc-gold)]">
+            <a href={mailLink("Project enquiry — DS Developers")} className="block transition-colors hover:text-[var(--dsc-gold)]">
               {site.contact.email}
             </a>
             <p>{site.contact.hoursShort}</p>

@@ -23,9 +23,8 @@ export const site = {
     whatsappDisplay: "+91 98933 53200",
     /** PLACEHOLDER */
     email: "info@dsglobalventures.com",
-    /** PLACEHOLDER */
-    address: "Office address to be updated, India",
-    city: "India",
+    address: "64, Chatrapati Shivaji, Chuna Bhatti, Bhopal 462016",
+    city: "Bhopal",
     hours: "Monday – Saturday, 9:30 AM – 6:30 PM",
     hoursShort: "Mon – Sat · 9:30 AM – 6:30 PM",
   },

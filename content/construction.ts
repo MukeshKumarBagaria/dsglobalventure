@@ -1,16 +1,16 @@
 /**
- * DS Construction — copy for /ds-construction (a DS Global Ventures business).
+ * DS Developers — copy for /ds-developers (a DS Global Ventures business).
  * Same claims policy as the rest of the site: services and working practices only — no certifications, client
  * names or other figures until the client supplies them. The `highlights` figures come from the client's page design.
  */
 
 export const construction = {
-  name: "DS Construction",
-  descriptor: "Premium & Government Construction",
+  name: "DS Developers",
+  descriptor: "Premium & Government Developers",
   parent: "A DS Global Ventures company",
   tagline: "Built for generations. Delivered with precision.",
   description:
-    "DS Construction delivers design-build, civil and finishing works for premium private clients and government departments — planned, documented and built to the approved specification.",
+    "DS Developers deliver design-build, civil and finishing works for premium private clients and government departments — planned, documented and built to the approved specification.",
 };
 
 export const constructionNav = [
@@ -62,7 +62,7 @@ export const sectors: { id: string; numeral: string; icon: SectorIcon; title: st
 ];
 
 export const expertise: { title: string; text: string }[] = [
-  { title: "Design & Build", text: "One contract from concept to completion — design coordination, approvals support and construction under a single team." },
+  { title: "Design & Build", text: "One contract from concept to completion — design coordination, approvals support and development under a single team." },
   { title: "Civil & Structural Works", text: "Foundations, RCC frames, masonry and site development, executed to the structural drawings and approved specifications." },
   { title: "Government Contracts", text: "Execution of public works to tender conditions, with the documentation, measurements and inspections the contract requires." },
   { title: "Project Management", text: "Planning, scheduling, procurement and site supervision, with progress reported against agreed milestones." },
@@ -74,7 +74,7 @@ export const approach: { title: string; text: string }[] = [
   { title: "Brief & Site Study", text: "Requirements, site conditions, budget and timelines are understood before anything is priced." },
   { title: "Drawings & Approvals", text: "Design, drawings and specifications are finalised and the necessary approvals pursued." },
   { title: "Estimation & Programme", text: "A transparent estimate and a milestone programme agreed with you in writing." },
-  { title: "Construction & Quality Checks", text: "Work proceeds to the approved drawings, with stage-wise inspections and records." },
+  { title: "Development & Quality Checks", text: "Work proceeds to the approved drawings, with stage-wise inspections and records." },
   { title: "Handover & After-care", text: "Snag-free handover with documentation, followed by support through the defect-liability period." },
 ];
 

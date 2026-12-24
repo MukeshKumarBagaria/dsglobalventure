@@ -25,7 +25,7 @@ const viewerDocs: ViewerDoc[] = catalogDocuments.map((d) => ({
 
 /**
  * DS Global Ventures header, footer and floating actions. Used by the (site) route group and the 404 page;
- * sister-business pages such as /ds-construction bring their own chrome.
+ * sister-business pages such as /ds-developers bring their own chrome.
  * The catalogue controller is site-wide so any `data-doc-open` link (mega menu, product pages, catalogue)
  * opens the in-page PDF viewer, and #doc= / #quote= deep links work on every page.
  */

@@ -64,7 +64,7 @@ export const images = {
   complex: { src: lean(industrialComplex), alt: "Large industrial complex with pipes and tanks" },
   pharma: { src: lean(pharmaProduction), alt: "Pharmaceutical production staff in a clean manufacturing area" },
   pellets: { src: lean(polymerPellets), alt: "Close-up of polymer pellets" },
-  construction: { src: lean(constructionSiteDusk), alt: "Construction site with cranes at dusk" },
+  construction: { src: lean(constructionSiteDusk), alt: "Buildings under development with cranes at dusk" },
   textile: { src: lean(textileMill), alt: "Rows of spinning machines in a textile mill" },
 } satisfies Record<string, SiteImage>;
 

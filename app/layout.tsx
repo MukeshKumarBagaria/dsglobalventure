@@ -92,11 +92,10 @@ const organizationSchema = {
       email: site.contact.email,
       telephone: site.contact.phoneE164,
       logo: absoluteUrl("/icons/icon-512.png"),
-      // the street address stays out of the structured data until the real one replaces the placeholder in lib/site.ts
       address: {
         "@type": "PostalAddress",
         addressCountry: "IN",
-        ...(/to be updated/i.test(site.contact.address) ? {} : { streetAddress: site.contact.address }),
+        streetAddress: site.contact.address,
       },
       contactPoint: {
         "@type": "ContactPoint",
@@ -148,7 +147,7 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
       <body className="min-h-dvh bg-white">
         <script dangerouslySetInnerHTML={{ __html: bootScript }} />
         <script type="application/ld+json" dangerouslySetInnerHTML={jsonLd(organizationSchema)} />
-        {/* site chrome lives in each route group's layout: (site) for DS Global, its own for /ds-construction */}
+        {/* site chrome lives in each route group's layout: (site) for DS Global, its own for /ds-developers */}
         {children}
       </body>
     </html>

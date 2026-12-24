@@ -6,7 +6,7 @@ import { useRef } from "react";
 import { SectorIcon } from "@/components/construction/sector-icon";
 import { constructionNav, sectors } from "@/content/construction";
 
-/** DS Construction header: anchor links (Sectors opens a menu of the three sectors), a way back to DS Global
+/** DS Developers header: anchor links (Sectors opens a menu of the three sectors), a way back to DS Global
  *  Ventures, and a <details> menu on phones. */
 export function ConstructionHeader() {
   const menu = useRef<HTMLDetailsElement>(null);
@@ -15,17 +15,17 @@ export function ConstructionHeader() {
     <header className="dsc-nav">
       <div className="container-wide flex h-[76px] items-center justify-between gap-6">
         <div className="flex min-w-0 items-center gap-10">
-          <Link href="/ds-construction" className="flex min-w-0 items-center gap-3">
+          <Link href="/ds-developers" className="flex min-w-0 items-center gap-3">
             <span aria-hidden className="dsc-mark shrink-0">
               DS
             </span>
             <span className="flex min-w-0 flex-col leading-none">
-              <span className="dsc-serif text-[1.4rem] whitespace-nowrap text-white!">DS Construction</span>
+              <span className="dsc-serif text-[1.4rem] whitespace-nowrap text-white!">DS Developers</span>
               <span className="dsc-sub mt-1">A DS Global Ventures company</span>
             </span>
           </Link>
 
-          <nav aria-label="DS Construction" className="hidden border-l border-white/12 pl-10 lg:block">
+          <nav aria-label="DS Developers" className="hidden border-l border-white/12 pl-10 lg:block">
             <ul className="flex items-center gap-8">
               {constructionNav.map((l) =>
                 l.href === "#sectors" ? (
