@@ -275,6 +275,305 @@ export const posts: BlogPost[] = [
       },
     ],
   },
+  {
+    slug: "chemical-grades-technical-lab-pharma-food",
+    title: "Technical, Laboratory, Pharma or Food Grade? How to Choose the Right Chemical Grade",
+    seoTitle: "Chemical Grades Explained: Technical to Pharma",
+    description:
+      "Technical, laboratory, AR, pharmacopoeia and food grades compared: what each grade guarantees, what it costs you, and how to specify the one you need.",
+    excerpt:
+      "The same chemical can be sold in several grades, and the label alone does not tell you which one your process needs. Here is what technical, laboratory, analytical, pharmacopoeia and food grades actually guarantee, and how to specify the right one.",
+    category: "Product Knowledge",
+    published: "2026-12-29",
+    image: "pharma",
+    products: ["methanol", "acetone", "phenol", "formaldehyde", "paraformaldehyde"],
+    body: [
+      {
+        type: "p",
+        text: "**Short answer:** buy the lowest grade whose specification covers every parameter your process is sensitive to, and no higher. Technical or industrial grade suits most manufacturing uses such as resins, coatings and solvents. Laboratory and analytical grades are for testing and research. Pharmacopoeia and food grades are needed only when the chemical ends up in a medicine or a food, and they come with regulatory and documentation duties that go well beyond purity.",
+      },
+      {
+        type: "p",
+        text: "A grade is a promise about two things: how pure the material is, and which impurities have been tested and limited. Two drums of [methanol](/products/methanol) can both be more than 99% pure and still behave differently in your process, because one grade limits water, acidity or non-volatile residue and the other does not. Choosing a grade is really choosing which of those limits you need written down.",
+      },
+      { type: "h2", text: "The common grades at a glance" },
+      {
+        type: "table",
+        head: ["Grade", "Typical use", "What the specification covers", "Relative cost"],
+        rows: [
+          ["Technical / industrial", "Manufacturing: resins, adhesives, coatings, solvents, intermediates", "Main assay plus the few parameters that matter for industrial use", "Lowest"],
+          ["Laboratory (LR)", "General lab work, teaching, non-critical tests", "Assay and a short list of common impurities", "Higher, sold in small packs"],
+          ["Analytical reagent (AR / ACS)", "Quantitative analysis, quality control testing", "Tight limits on a defined list of impurities, set by a published standard", "Higher still"],
+          ["Pharmacopoeia (IP, BP, USP, Ph. Eur.)", "Medicines: active ingredients, excipients, process solvents", "Every test in the pharmacopoeia monograph, plus GMP and traceability duties", "High"],
+          ["Food grade (FCC, FSSAI)", "Food additives, processing aids, food-contact uses", "Identity, assay and limits for heavy metals and other contaminants", "High"],
+        ],
+      },
+      {
+        type: "p",
+        text: "Grade names are not used the same way by every producer, and a name on its own guarantees nothing. What counts is the specification sheet behind it and the [certificate of analysis](/blog/how-to-read-a-certificate-of-analysis) that comes with each batch.",
+      },
+      { type: "h2", text: "Technical and industrial grade" },
+      {
+        type: "p",
+        text: "Technical grade, also called industrial or commercial grade, is made for manufacturing. Its specification focuses on the main assay and the handful of properties that affect industrial use, such as water content, colour, acidity or density. It is the grade most plywood, laminate, paint, adhesive and chemical plants buy, because their processes are designed around it.",
+      },
+      {
+        type: "p",
+        text: "Technical grade is not a polite word for impure. A good technical-grade specification can be very tight on the parameters that matter. [Phenol](/products/phenol) for phenolic resins, for example, is usually bought on purity, freezing point, water content and colour, because those are the properties that change how the resin behaves. What technical grade does not do is test for impurities that only matter in a laboratory, a medicine or a food.",
+      },
+      { type: "h3", text: "When technical grade is the right choice" },
+      {
+        type: "ul",
+        items: [
+          "The chemical is a raw material or solvent in an industrial process, not an ingredient in a medicine or a food.",
+          "Your process has been run successfully on this grade before, or the specification covers every parameter your technical team cares about.",
+          "You buy in drums, IBCs, bags or bulk rather than in bottles.",
+        ],
+      },
+      { type: "h2", text: "Laboratory and analytical reagent grades" },
+      {
+        type: "p",
+        text: "Laboratory reagent (LR) grade is a general-purpose grade for teaching, routine lab work and tests where small impurities do not change the result. Analytical reagent (AR) grade goes further: it limits a defined list of impurities to low levels, so that the reagent itself does not distort a measurement. In many markets AR grades are written to the American Chemical Society (ACS) reagent specifications or an equivalent national standard.",
+      },
+      {
+        type: "p",
+        text: "These grades are usually sold in bottles and small cans, and they cost far more per kilogram than technical grade. Using AR grade as a production raw material is rarely worth it. If a production process genuinely needs a tighter limit on one impurity, it is normally cheaper to specify that one limit on a technical or special grade than to buy reagent-grade material in bulk.",
+      },
+      { type: "h2", text: "Pharmacopoeia grades: IP, BP, USP and Ph. Eur." },
+      {
+        type: "p",
+        text: "A pharmacopoeia is an official book of standards for medicines and their ingredients. The Indian Pharmacopoeia (IP), British Pharmacopoeia (BP), United States Pharmacopeia (USP) and European Pharmacopoeia (Ph. Eur.) each publish monographs that list the tests, methods and limits a substance must meet. A product labelled IP, BP or USP grade claims to meet every requirement of the relevant monograph.",
+      },
+      {
+        type: "p",
+        text: "Purity is only part of it. A material used in a medicine also has to be made and handled under Good Manufacturing Practice (GMP), with traceability back to the manufacturing site, change control and the documents a drug regulator expects to see. That is why a high-purity technical product is not a substitute for a pharmacopoeia grade, even if the numbers on its certificate look similar.",
+      },
+      { type: "h3", text: "Questions to answer before buying a pharma grade" },
+      {
+        type: "ol",
+        items: [
+          "**Which pharmacopoeia and which edition** does your product registration or customer require?",
+          "**What is the material's role:** active ingredient, excipient, or a solvent used in processing?",
+          "**Which documents** does your quality team need: certificate of analysis, manufacturer details, GMP evidence, residual solvent or elemental impurity statements?",
+          "**Does the manufacturing site need to be approved** in your own supplier qualification before the first order?",
+        ],
+      },
+      { type: "h2", text: "Food grade" },
+      {
+        type: "p",
+        text: "Food-grade chemicals are used as additives, processing aids or in contact with food. Specifications are often written to the Food Chemicals Codex (FCC) or to the standards set by the regulator in the country of use. In India that is the Food Safety and Standards Authority of India (FSSAI), whose regulations list the additives that may be used and the purity criteria they must meet. Food-grade specifications typically add identity tests and strict limits on heavy metals such as lead and arsenic.",
+      },
+      {
+        type: "p",
+        text: "As with pharma grades, the documentation matters as much as the material. Food manufacturers usually ask for a specification sheet, a certificate of analysis per batch and evidence that the product was handled so that it could not be contaminated on the way.",
+      },
+      { type: "h2", text: "How to choose: a five-step check" },
+      {
+        type: "ol",
+        items: [
+          "**Start from the end use.** If the chemical goes into a medicine or a food, you need the matching pharmacopoeia or food grade. If it goes into an industrial process, start with technical grade.",
+          "**List the parameters your process is sensitive to.** Water, colour, acidity, metals and specific impurities are the usual ones. Ask your production or QC team, and check past problems.",
+          "**Compare that list with the specification sheet,** not the grade name. Every parameter on your list should have a limit and a test method.",
+          "**Decide which documents each delivery needs:** certificate of analysis, safety data sheet, specification sheet, and any regulatory statements.",
+          "**Write the grade and specification on the purchase order,** so the delivery can be checked against it on arrival.",
+        ],
+      },
+      { type: "h2", text: "Mistakes that cost buyers money" },
+      {
+        type: "ul",
+        items: [
+          "**Over-specifying:** buying reagent or pharma grade for an industrial process that runs perfectly well on technical grade.",
+          "**Under-specifying:** ordering by chemical name only, then discovering that the water or colour limit your process needs was never part of the deal.",
+          "**Trusting the label:** treating the words “pure” or “high grade” on a quote as a specification.",
+          "**Switching grades without trials:** a different grade, or the same grade from another producer, can behave differently. Run a trial batch first.",
+          "**Forgetting the documents:** a pharma or food customer may reject material that is chemically fine but arrives without the paperwork they need.",
+        ],
+      },
+      { type: "h2", text: "Frequently asked questions" },
+      { type: "h3", text: "Is technical grade lower quality than laboratory grade?" },
+      {
+        type: "p",
+        text: "Not necessarily. Technical grade is tested for the properties that matter in manufacturing, often to tight limits. Laboratory grade is tested for a different set of impurities that matter in lab work. The right question is whether the specification covers what your process needs.",
+      },
+      { type: "h3", text: "Can I use an industrial-grade solvent in a pharmaceutical plant?" },
+      {
+        type: "p",
+        text: "Only if your quality system and your regulator allow it for that specific use. Solvents used in making medicines are normally held to pharmacopoeia or equivalent standards, with GMP and traceability. Check with your quality assurance team before ordering.",
+      },
+      { type: "h3", text: "What do AR, LR and ACS mean?" },
+      {
+        type: "p",
+        text: "LR stands for laboratory reagent, a general lab grade. AR stands for analytical reagent, a higher-purity grade with tight impurity limits for analysis. ACS refers to grades that meet the American Chemical Society's reagent specifications.",
+      },
+      { type: "h3", text: "How do I check which grade I actually received?" },
+      {
+        type: "p",
+        text: "Compare the grade and batch number on the packaging with the certificate of analysis, and the results on the certificate with the specification you ordered against. Our guide on [how to read a certificate of analysis](/blog/how-to-read-a-certificate-of-analysis) walks through it field by field.",
+      },
+      { type: "h2", text: "Tell us the grade and the application" },
+      {
+        type: "p",
+        text: "When you [send an enquiry](/contact), include the product, the grade or specification you work to, your application, the quantity and the delivery location. Specifications and documentation are coordinated as applicable for each supply; see our [quality page](/quality) and the specification sheets in our [product catalogue](/product-catalog).",
+      },
+    ],
+  },
+  {
+    slug: "how-to-import-chemicals-into-india-checklist",
+    title: "How to Import Chemicals into India: A Buyer’s Checklist",
+    seoTitle: "How to Import Chemicals into India: Checklist",
+    description:
+      "A step-by-step checklist for importing industrial chemicals into India: IEC, HS code and import policy, BIS and safety rules, documents, duty and clearance.",
+    excerpt:
+      "Importing an industrial chemical into India is mostly a paperwork exercise, and most delays come from a missing licence or a document that does not match. Work through this checklist before the order is placed, not after the ship arrives.",
+    category: "Supply & Logistics",
+    published: "2026-12-29",
+    image: "port",
+    products: ["phenol", "methanol", "acetone", "formaldehyde", "paraformaldehyde"],
+    body: [
+      {
+        type: "p",
+        text: "**Short answer:** to import a chemical into India you need an Importer Exporter Code (IEC), the correct HS code for the product, confirmation that the import policy for that code allows it, any product-specific registrations or licences, a matching set of shipping and quality documents, and a customs broker to file the Bill of Entry and pay the duty. Most delays come from the steps buyers check last.",
+      },
+      {
+        type: "p",
+        text: "This checklist covers the general steps for industrial chemicals such as solvents and resin raw materials. Rules change and some products carry extra controls, so confirm the current position for your exact product with your customs broker and the relevant authority before you place the order.",
+      },
+      { type: "h2", text: "Step 1: Get an Importer Exporter Code (IEC)" },
+      {
+        type: "p",
+        text: "An IEC is the registration that lets a business import or export goods in India. It is issued online by the Directorate General of Foreign Trade (DGFT) and is linked to the business's PAN. Customs will not clear a commercial import without it, so this is the first thing to have in place. Keep the IEC details updated on the DGFT portal, because an outdated IEC can hold up clearance.",
+      },
+      { type: "h2", text: "Step 2: Classify the product with the right HS code" },
+      {
+        type: "p",
+        text: "Every product is classified under the Harmonised System (HS). India uses an eight-digit version of the code in its customs tariff and its import policy, known as ITC(HS). The HS code decides the duty rate, whether the import is free or restricted, and which other rules apply. Getting it wrong can mean paying the wrong duty, delays while customs reclassifies the goods, or penalties.",
+      },
+      {
+        type: "ul",
+        items: [
+          "Classify by the chemical's exact identity, using its name and CAS number, and by its form (for example, a solution or a solid).",
+          "Check the code against the supplier's commercial invoice and safety data sheet, so all documents agree.",
+          "Ask your customs broker to confirm the classification before the first shipment.",
+        ],
+      },
+      {
+        type: "p",
+        text: "Our [product pages](/products) list the HS code and CAS number for each product we handle, as a starting point for your own classification.",
+      },
+      { type: "h2", text: "Step 3: Check the import policy for that code" },
+      {
+        type: "p",
+        text: "The ITC(HS) import policy marks each code as free, restricted or prohibited. Most industrial chemicals are free to import, but restricted items need an authorisation from DGFT before shipment, and some codes carry policy conditions. Read the policy and any notes for your code on the DGFT website, and check again for repeat orders, because policies are amended from time to time.",
+      },
+      { type: "h2", text: "Step 4: Check product-specific rules" },
+      {
+        type: "p",
+        text: "Beyond customs, several sets of rules can apply to a chemical depending on what it is and how it will be stored and used. Work through each one:",
+      },
+      {
+        type: "table",
+        head: ["Rule area", "What to check", "Who to ask"],
+        rows: [
+          ["BIS Quality Control Orders", "Whether the product falls under a Quality Control Order that requires the producer to hold a BIS licence", "Bureau of Indian Standards list for your product"],
+          ["Hazardous chemical rules", "Notification, storage and safety duties for hazardous chemicals at your site", "State factory or environment authority, your safety consultant"],
+          ["Storage licences for flammables", "Whether the quantity of flammable solvent you will store needs a licence", "PESO or the state licensing authority"],
+          ["Controlled substances", "Whether the product is notified as a controlled substance or precursor, which needs registration and import permission", "Narcotics Commissioner's current list"],
+          ["Pharma and food uses", "Extra approvals if the chemical goes into a medicine or a food", "CDSCO or FSSAI, depending on the use"],
+        ],
+      },
+      {
+        type: "p",
+        text: "BIS Quality Control Orders deserve special attention. When a product is covered, imports are generally allowed only if the overseas manufacturer holds a valid BIS licence for it, and the list of covered chemicals has changed several times in recent years. Check the current status for your product before you agree a source.",
+      },
+      { type: "h2", text: "Step 5: Agree the specification and the Incoterms" },
+      {
+        type: "p",
+        text: "Before you sign, settle what is being bought and who is responsible for what along the way:",
+      },
+      {
+        type: "ul",
+        items: [
+          "**Specification:** the grade, the parameters and limits, and the test methods, referenced on the purchase order. Our guide to [chemical grades](/blog/chemical-grades-technical-lab-pharma-food) explains how to set this.",
+          "**Packaging:** drums, IBCs, bags or ISO tanks, matched to your storage. See [choosing packaging for industrial chemicals](/blog/choosing-packaging-for-industrial-chemicals).",
+          "**Incoterms:** for example FOB, CFR or CIF, which decide who pays freight and insurance and where risk passes to you.",
+          "**Port of discharge and final delivery location,** so freight and inland transport can be planned.",
+        ],
+      },
+      { type: "h2", text: "Step 6: Collect a matching set of documents" },
+      {
+        type: "p",
+        text: "Customs, your bank and your own quality team all rely on the same documents, and they must agree with each other on product name, HS code, quantity and value.",
+      },
+      {
+        type: "table",
+        head: ["Document", "Why it matters"],
+        rows: [
+          ["Commercial invoice", "States the product, quantity, value and Incoterms; the basis for duty"],
+          ["Packing list", "Shows the packages, net and gross weights, and marks"],
+          ["Bill of lading or airway bill", "The transport document; needed to take delivery"],
+          ["Certificate of origin", "Needed to claim a lower duty under a trade agreement, where one applies"],
+          ["Certificate of analysis (COA)", "Shows the batch meets the agreed specification"],
+          ["Safety data sheet (SDS / MSDS)", "Hazard, handling and transport information for customs, the transporter and your site"],
+          ["Insurance certificate", "Where you or the seller insure the cargo, depending on the Incoterms"],
+          ["Licences and registrations", "Any BIS, controlled-substance or other permission from Step 4"],
+        ],
+      },
+      {
+        type: "p",
+        text: "If you are not sure what a COA should show, read our guide on [how to read a certificate of analysis](/blog/how-to-read-a-certificate-of-analysis). Our [product catalogue](/product-catalog) also holds COA and MSDS examples for many of the products we handle.",
+      },
+      { type: "h2", text: "Step 7: File the Bill of Entry and pay the duty" },
+      {
+        type: "p",
+        text: "Your customs broker files the Bill of Entry electronically on ICEGATE, the Indian customs portal, ideally before the cargo arrives. Customs may assess it on the documents alone or inspect the goods. Import duty on most chemicals is made up of Basic Customs Duty, the Social Welfare Surcharge and Integrated GST (IGST). IGST paid on import can usually be claimed as input tax credit by a GST-registered business. Check the current rates for your HS code, since they change with the annual budget and other notifications.",
+      },
+      { type: "h2", text: "Step 8: Clear, transport and receive" },
+      {
+        type: "ul",
+        items: [
+          "Once duty is paid and customs gives an out-of-charge order, arrange pick-up promptly, because port storage and container detention charges add up quickly.",
+          "Hazardous chemicals must move by road in vehicles and with labelling that meet the transport rules for their hazard class.",
+          "On arrival, check the batch numbers on the packaging against the COA, take a retained sample, and file the documents for your records.",
+        ],
+      },
+      { type: "h2", text: "Common delays and how to avoid them" },
+      {
+        type: "ul",
+        items: [
+          "**Mismatched documents:** a different product name or HS code on the invoice and the SDS. Check every document against the purchase order before the ship sails.",
+          "**A missing licence:** a BIS licence or controlled-substance permission discovered at the port. Settle Step 4 before you agree the source.",
+          "**Wrong classification:** a code chosen on price rather than identity. Confirm it with your broker first.",
+          "**Late filing:** filing the Bill of Entry after arrival instead of in advance, which adds days of port charges.",
+        ],
+      },
+      { type: "h2", text: "Frequently asked questions" },
+      { type: "h3", text: "Do I need an IEC to import chemicals into India?" },
+      {
+        type: "p",
+        text: "Yes, for commercial imports. The IEC is issued online by DGFT and is linked to the business's PAN. A few narrow exemptions exist, such as imports for personal use, but they do not cover normal business purchases.",
+      },
+      { type: "h3", text: "How do I find the HS code for a chemical?" },
+      {
+        type: "p",
+        text: "Start from the chemical's name, CAS number and form, and look it up in the Indian customs tariff. Confirm the code with your customs broker, and make sure the supplier uses the same code on the invoice.",
+      },
+      { type: "h3", text: "Can I import chemicals without a BIS licence?" },
+      {
+        type: "p",
+        text: "For most chemicals, BIS certification is not required. For products covered by a Quality Control Order, the overseas manufacturer generally needs a valid BIS licence for the import to be cleared. Check the current list for your product.",
+      },
+      { type: "h3", text: "Can I avoid importing altogether?" },
+      {
+        type: "p",
+        text: "Often, yes. Buying from a supplier who handles sourcing and supply within India means the import formalities, where there are any, are handled before the material reaches you.",
+      },
+      { type: "h2", text: "Share your requirement" },
+      {
+        type: "p",
+        text: "If you would rather not manage every step yourself, [send us your requirement](/contact) with the product, grade, quantity and delivery location. Read how we work on our [sourcing and supply page](/sourcing-supply).",
+      },
+    ],
+  },
 ];
 
 export function getPost(slug: string) {
