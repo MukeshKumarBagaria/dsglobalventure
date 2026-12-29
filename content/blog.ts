@@ -32,6 +32,141 @@ export type BlogPost = {
 
 export const posts: BlogPost[] = [
   {
+    slug: "how-to-read-a-safety-data-sheet-sds",
+    title: "How to Read a Safety Data Sheet (SDS) in Five Minutes",
+    seoTitle: "How to Read a Safety Data Sheet (SDS)",
+    description:
+      "An SDS has 16 sections, but buyers only need a few to plan storage, handling and transport. Here is which ones to read first, with real examples.",
+    excerpt:
+      "A safety data sheet runs to ten pages or more, and most people only skim the first one. Here are the sections that matter when you buy, store and move an industrial chemical, and what to look for in each.",
+    category: "Quality & Documents",
+    published: "2026-12-29",
+    image: "stainlessTanks",
+    products: ["methanol", "acetone", "phenol", "formaldehyde", "paraformaldehyde"],
+    body: [
+      {
+        type: "p",
+        text: "**Short answer:** read sections 1, 2, 7, 8, 9, 14 and 16 first. They tell you what the product is, how dangerous it is, how to store it, what protection your team needs, the key physical numbers, how it has to be transported and how current the sheet is. That takes about five minutes. The other sections matter too, but mostly when something goes wrong.",
+      },
+      {
+        type: "p",
+        text: "A safety data sheet, or SDS, is the standard document that comes with a hazardous chemical. Older sheets are often called MSDS, for material safety data sheet. The name changed when countries moved to the Globally Harmonized System (GHS), which fixed the layout at 16 sections in the same order. So once you know where to look on one SDS, you know where to look on all of them.",
+      },
+      { type: "h2", text: "SDS, COA and spec sheet: which is which" },
+      {
+        type: "p",
+        text: "People mix these up all the time. The SDS is about safety: hazards, handling, storage, first aid and transport. It stays the same from batch to batch and is revised only when the information changes. The certificate of analysis (COA) is about quality: the test results for one batch. The specification sheet sets the limits a grade is sold against. You usually need all three. Our guide on [how to read a certificate of analysis](/blog/how-to-read-a-certificate-of-analysis) covers the COA.",
+      },
+      { type: "h2", text: "The seven sections to read first" },
+      { type: "h3", text: "Section 1: Identification" },
+      {
+        type: "p",
+        text: "This names the product, gives its recommended uses and lists the supplier with an emergency phone number. Check that the product name matches your order. A sheet for the wrong product, or the wrong concentration, is no use to you.",
+      },
+      { type: "h3", text: "Section 2: Hazard identification" },
+      {
+        type: "p",
+        text: "This is the most important page. It shows the GHS pictograms, the signal word and the hazard statements. The signal word is either “Danger” for more severe hazards or “Warning” for less severe ones. Hazard statements start with H, for example “Highly flammable liquid and vapour”. Precautionary statements start with P and tell you what to do about it, such as “Keep away from heat and open flames”.",
+      },
+      {
+        type: "p",
+        text: "Take [methanol](/products/methanol). Its SDS will show it as a highly flammable liquid and as toxic if swallowed, inhaled or in contact with skin. That one page already tells your stores team it needs a cool, ventilated place away from ignition sources, and tells your safety officer the exposure risk is real.",
+      },
+      { type: "h3", text: "Section 7: Handling and storage" },
+      {
+        type: "p",
+        text: "This gives practical rules: ventilation, earthing during transfer, the right storage temperature, and what not to store the product next to. For a flammable solvent like [acetone](/products/acetone), expect notes on keeping containers closed, avoiding sparks and bonding equipment to stop static. For [formaldehyde solution](/products/formaldehyde), expect a storage temperature range, because it can form solids if it gets too cold.",
+      },
+      { type: "h3", text: "Section 8: Exposure controls and personal protection" },
+      {
+        type: "p",
+        text: "Here you find exposure limits for the workplace and the protective equipment your team should use: gloves, eye protection, respiratory protection and ventilation. Look at the glove type, not just the word “gloves”. Different chemicals need different glove materials.",
+      },
+      { type: "h3", text: "Section 9: Physical and chemical properties" },
+      {
+        type: "p",
+        text: "This is the section of numbers: appearance, odour, boiling point, flash point, density, solubility and so on. Two of them matter most to buyers. The flash point tells you how easily the liquid catches fire. Methanol and acetone both have flash points below normal room temperature, which is why they are handled as flammable liquids. The density tells you how many kilograms fit in a drum or a tanker, which affects your order quantity and freight.",
+      },
+      { type: "h3", text: "Section 14: Transport information" },
+      {
+        type: "p",
+        text: "This lists the UN number, the proper shipping name, the transport hazard class and the packing group. Your transporter needs these. For example, methanol is UN 1230 and acetone is UN 1090, both in Class 3 for flammable liquids. If the details here don’t match the labels and transport papers, sort it out before the vehicle leaves. Our article on [choosing packaging for industrial chemicals](/blog/choosing-packaging-for-industrial-chemicals) explains how the hazard class affects pack choice.",
+      },
+      { type: "h3", text: "Section 16: Other information" },
+      {
+        type: "p",
+        text: "This shows the date the sheet was prepared or last revised, and often what changed. An SDS that is many years old may not reflect current classification. If the date looks old, ask the supplier for the latest version.",
+      },
+      { type: "h2", text: "The other nine sections, in one line each" },
+      {
+        type: "table",
+        head: ["Section", "What it covers", "When you need it"],
+        rows: [
+          ["3. Composition", "The ingredients and their CAS numbers", "Checking you have the right product and concentration"],
+          ["4. First-aid measures", "What to do after contact, inhalation or swallowing", "Training and incidents"],
+          ["5. Fire-fighting measures", "Suitable extinguishers and fire hazards", "Fire planning for your store"],
+          ["6. Accidental release", "How to contain and clean up a spill", "Spill kits and response"],
+          ["10. Stability and reactivity", "Conditions and materials to avoid", "Storage layout and mixing risks"],
+          ["11. Toxicological information", "Health effects in detail", "Your safety and medical team"],
+          ["12. Ecological information", "Effects on water, soil and wildlife", "Environmental compliance"],
+          ["13. Disposal", "How to dispose of waste and empty containers", "Handling residues and empties"],
+          ["15. Regulatory information", "Rules that apply to the product", "Compliance checks"],
+        ],
+      },
+      { type: "h2", text: "Who in your company should read what" },
+      {
+        type: "ul",
+        items: [
+          "**Purchasing:** sections 1, 2, 9 and 14, to confirm the product, plan quantities and book suitable transport.",
+          "**Stores and warehouse:** sections 2, 7 and 10, to set up safe storage and keep incompatible products apart.",
+          "**Safety officer:** sections 2, 4, 5, 6 and 8, for protective equipment, first aid and emergency plans.",
+          "**Production:** sections 7, 8 and 9, for safe handling on the shop floor.",
+        ],
+      },
+      { type: "h2", text: "Warning signs on an SDS" },
+      {
+        type: "ul",
+        items: [
+          "**No revision date,** or a date many years old.",
+          "**Sections missing** or out of the standard order.",
+          "**A different product or concentration** from what you ordered.",
+          "**No emergency phone number** in section 1.",
+          "**Transport details that don’t match** the labels on the drums or the vehicle documents.",
+        ],
+      },
+      {
+        type: "p",
+        text: "None of these means the product is bad. But each one is a reason to ask for a corrected sheet before the material reaches your site.",
+      },
+      { type: "h2", text: "Frequently asked questions" },
+      { type: "h3", text: "Is an MSDS the same as an SDS?" },
+      {
+        type: "p",
+        text: "Mostly, yes. MSDS is the older name. SDS is the name used under GHS, with a fixed 16-section layout. Many people in India still say MSDS, and you will see both on documents.",
+      },
+      { type: "h3", text: "Does the SDS change with every batch?" },
+      {
+        type: "p",
+        text: "No. The SDS describes the product, not the batch. It is revised when the hazard information or the rules change. The certificate of analysis is the document that changes with each batch.",
+      },
+      { type: "h3", text: "Where should we keep the SDS?" },
+      {
+        type: "p",
+        text: "Where the people who handle the chemical can reach it quickly: in the store, near the point of use, and with your safety officer. Many sites keep a printed copy and a digital one.",
+      },
+      { type: "h3", text: "Can I see an SDS before I buy?" },
+      {
+        type: "p",
+        text: "Yes, you should ask for it at the enquiry stage. It helps you check storage, protective equipment and transport before you commit. Our [product catalogue](/product-catalog) has MSDS documents for many of the products we handle.",
+      },
+      { type: "h2", text: "Ask for the documents with your enquiry" },
+      {
+        type: "p",
+        text: "When you [send an enquiry](/contact), mention which documents you need with the supply, such as the SDS and a COA for each batch. Documentation is coordinated as applicable for each order; see our [quality page](/quality) for how it works.",
+      },
+    ],
+  },
+  {
     slug: "how-to-request-a-quote-for-industrial-chemicals",
     title: "How to Ask for a Chemical Quote That Gets You the Right Price, Fast",
     seoTitle: "How to Request a Quote for Industrial Chemicals",
