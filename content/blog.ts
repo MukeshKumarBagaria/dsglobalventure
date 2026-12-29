@@ -32,6 +32,136 @@ export type BlogPost = {
 
 export const posts: BlogPost[] = [
   {
+    slug: "how-to-request-a-quote-for-industrial-chemicals",
+    title: "How to Ask for a Chemical Quote That Gets You the Right Price, Fast",
+    seoTitle: "How to Request a Quote for Industrial Chemicals",
+    description:
+      "What to put in a chemical enquiry so suppliers can quote quickly and accurately: product, grade, quantity, packaging, delivery and documents, with examples.",
+    excerpt:
+      "A vague enquiry gets a vague price, or no reply at all. Here is what to put in a request for quote for an industrial chemical, with a ready example you can copy.",
+    category: "Buying Guide",
+    published: "2026-12-29",
+    image: "warehouse",
+    products: ["phenol", "methanol", "acetone", "formaldehyde", "paraformaldehyde"],
+    body: [
+      {
+        type: "p",
+        text: "**Short answer:** tell the supplier six things. The product and its CAS number. The grade or specification. How much you need and how often. The packaging. Where it has to be delivered, and by when. And which documents you need with it. With those six, a supplier can give you a real price instead of a guess.",
+      },
+      {
+        type: "p",
+        text: "Most buyers send something like “Need methanol, please send best rate.” It feels quick. But the supplier now has to come back with five questions before they can quote. A day goes by. Sometimes the enquiry just sits there, because a complete one from another buyer gets answered first.",
+      },
+      { type: "h2", text: "Why the details change the price" },
+      {
+        type: "p",
+        text: "A chemical price is not one number. It moves with the grade, the pack size, the quantity and the distance to your plant. Two tonnes of [acetone](/products/acetone) in drums to a factory 900 km away is a very different quote from a full tanker to a plant near a port. If the supplier has to assume these things, they will usually assume the safe, expensive version.",
+      },
+      { type: "h2", text: "The six things every enquiry needs" },
+      { type: "h3", text: "1. The product, with its CAS number" },
+      {
+        type: "p",
+        text: "Write the chemical name the way your plant uses it, then add the CAS number. Names vary. Formaldehyde solution is also called formalin. Paraformaldehyde is sometimes written as PFA or “para”. The CAS number removes the doubt in one line. Our product pages list the CAS number for each product, for example [phenol](/products/phenol) and [formaldehyde](/products/formaldehyde).",
+      },
+      { type: "h3", text: "2. The grade or specification" },
+      {
+        type: "p",
+        text: "Say which grade you buy today, and the parameters your process cares about. For a solvent that might be purity and water content. For a resin raw material it might be purity, colour and acidity. If you have a specification sheet, attach it. If you are not sure which grade you need, say what the chemical is for and ask the supplier to suggest one.",
+      },
+      { type: "h3", text: "3. Quantity, and how often" },
+      {
+        type: "p",
+        text: "Give the quantity with a unit: kilograms, tonnes (MT) or litres. Then say if it is a one-time order, a trial lot, or a regular need such as “20 MT a month”. A regular requirement often gets better terms, because the supplier can plan for it.",
+      },
+      { type: "h3", text: "4. Packaging" },
+      {
+        type: "p",
+        text: "Drums, IBCs, bags or bulk tanker. Say what your site can receive and store. If you are unsure, say how you use the material and let the supplier suggest options. Our article on [choosing packaging for industrial chemicals](/blog/choosing-packaging-for-industrial-chemicals) explains the trade-offs.",
+      },
+      { type: "h3", text: "5. Delivery location and date" },
+      {
+        type: "p",
+        text: "Give the city and pin code of the delivery point, not just the state. Freight can be a big part of the landed cost. Add when you need the material. “Within two weeks” and “end of next month” lead to different sourcing options.",
+      },
+      { type: "h3", text: "6. Documents" },
+      {
+        type: "p",
+        text: "Say which documents you need with each delivery. Most buyers ask for a certificate of analysis (COA) and a safety data sheet (SDS). Some also need a specification sheet or other papers for their own customers or auditors. Asking up front avoids a delay at dispatch. If you want to know what a good COA looks like, read [how to read a certificate of analysis](/blog/how-to-read-a-certificate-of-analysis).",
+      },
+      { type: "h2", text: "A ready example you can copy" },
+      {
+        type: "p",
+        text: "Here is what a complete enquiry looks like. Change the details to match your own need.",
+      },
+      {
+        type: "table",
+        head: ["Field", "Example"],
+        rows: [
+          ["Product", "Phenol, CAS 108-95-2"],
+          ["Grade / specification", "Technical grade, purity 99.5% min, water 0.1% max (spec sheet attached)"],
+          ["Quantity", "16 MT, then about 16 MT every month"],
+          ["Packaging", "Drums"],
+          ["Delivery", "Factory in Bhiwandi, Maharashtra, pin code included"],
+          ["Needed by", "Within three weeks of order"],
+          ["Documents", "COA for each batch, SDS"],
+          ["Application", "Phenolic resin for plywood"],
+        ],
+      },
+      {
+        type: "p",
+        text: "The numbers in this example are only there to show the format. Use the figures your process actually needs.",
+      },
+      { type: "h2", text: "Small things that get you a faster reply" },
+      {
+        type: "ul",
+        items: [
+          "**Say what the chemical is for.** “Phenolic resin for plywood” tells the supplier a lot about the grade and packaging that will work.",
+          "**Mention your current supply.** If you already buy this product, say which grade and pack size. It saves a round of questions.",
+          "**Give one contact person.** A name and a phone number that answers during working hours.",
+          "**Ask for what matters to you.** If payment terms or a fixed delivery date matter more than a small price difference, say so.",
+          "**Keep it in one message.** Five short messages over two days are harder to quote from than one complete one.",
+        ],
+      },
+      { type: "h2", text: "Mistakes that slow quotes down" },
+      {
+        type: "ul",
+        items: [
+          "**“Best rate” with no quantity.** The price for 200 kg and for 20 MT is not the same.",
+          "**A trade name only.** A brand or local name the supplier may not know. Add the chemical name and CAS number.",
+          "**No delivery location.** Without it, the supplier can only quote ex-works, and you still don’t know your landed cost.",
+          "**Grade left out.** The supplier may quote a grade that is cheaper but does not suit your process, or one that is better and costs more than you need.",
+          "**Documents asked for at dispatch.** Asking late can hold up the delivery.",
+        ],
+      },
+      { type: "h2", text: "Frequently asked questions" },
+      { type: "h3", text: "What is an RFQ?" },
+      {
+        type: "p",
+        text: "RFQ means request for quotation. It is the message you send a supplier asking for a price on a specific product, quantity and delivery. The more complete it is, the more accurate the price you get back.",
+      },
+      { type: "h3", text: "Do I need to share my exact specification?" },
+      {
+        type: "p",
+        text: "You don’t have to share everything. But the parameters that matter to your process should be in the enquiry. If they are not, you may get a price for material that does not work for you.",
+      },
+      { type: "h3", text: "Can I ask for a sample first?" },
+      {
+        type: "p",
+        text: "Yes, you can ask in the same enquiry. Say how much you need for trials and where it should go. Whether a sample is possible depends on the product and the source.",
+      },
+      { type: "h3", text: "Is it better to send the enquiry by form, email or WhatsApp?" },
+      {
+        type: "p",
+        text: "Whichever you prefer, as long as it carries the six details above. A form makes sure nothing is missed. WhatsApp is handy when you want a quick back-and-forth.",
+      },
+      { type: "h2", text: "Send your requirement" },
+      {
+        type: "p",
+        text: "Our [enquiry form](/contact) asks for exactly these details, so you can fill it in once and be done. You can also see how we work with buyers on our [sourcing and supply page](/sourcing-supply), and browse specification and safety documents in our [product catalogue](/product-catalog).",
+      },
+    ],
+  },
+  {
     slug: "resin-raw-materials-phenol-formaldehyde-paraformaldehyde",
     title: "Phenol, Formaldehyde and Paraformaldehyde: A Buyer’s Guide to Resin Raw Materials",
     seoTitle: "Resin Raw Materials Buyer’s Guide",
