@@ -132,16 +132,24 @@ let lastCrude: MarketPrices | null = null;
 let lastForex: MarketPrices | null = null;
 
 /**
- * Crude benchmarks for the header. Cached on the server and refreshed in the background every 5 minutes, so pages
+ * How often the header quotes are refreshed. The ticker sits in the layout of every public page, so each refresh
+ * re-renders every page that gets visited afterwards — and each re-render is an ISR write on Vercel. Hourly keeps
+ * that well inside the free plan's monthly allowance; a failed fetch is retried after 15 minutes.
+ */
+const REFRESH_OK = 3600;
+const REFRESH_RETRY = 900;
+
+/**
+ * Crude benchmarks for the header. Cached on the server and refreshed in the background every hour, so pages
  * stay static and visitors never call the APIs themselves. No `expire`: a page is never held back waiting for a
  * refresh. When every source fails it falls back to the last good prices (null if there are none — the ticker then
- * leaves them out) and retries after a minute.
+ * leaves them out) and retries after 15 minutes.
  */
 export async function getCrudePrices(): Promise<MarketPrices | null> {
   "use cache";
 
   const prices = await firstAvailable([() => fromYahoo(CRUDE_SYMBOLS), fromOilPriceApi]);
-  cacheLife({ stale: 300, revalidate: prices ? 300 : 60 });
+  cacheLife({ stale: 300, revalidate: prices ? REFRESH_OK : REFRESH_RETRY });
   if (prices) lastCrude = prices;
   return lastCrude;
 }
@@ -151,7 +159,7 @@ export async function getForexRates(): Promise<MarketPrices | null> {
   "use cache";
 
   const rates = await firstAvailable([() => fromYahoo(FOREX_SYMBOLS), fromCurrencyApi]);
-  cacheLife({ stale: 300, revalidate: rates ? 300 : 60 });
+  cacheLife({ stale: 300, revalidate: rates ? REFRESH_OK : REFRESH_RETRY });
   if (rates) lastForex = rates;
   return lastForex;
 }
