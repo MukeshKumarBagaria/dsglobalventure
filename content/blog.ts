@@ -32,6 +32,127 @@ export type BlogPost = {
 
 export const posts: BlogPost[] = [
   {
+    slug: "incoterms-fob-cif-ddp-chemical-buyers",
+    title: "FOB, CIF or DDP? Incoterms Explained for Chemical Buyers",
+    seoTitle: "Incoterms for Chemical Buyers: FOB, CIF, DDP",
+    description:
+      "What FOB, CFR, CIF, FCA, DAP and DDP mean when you buy chemicals, who pays freight and insurance, and where the risk passes to you.",
+    excerpt:
+      "Two quotes for the same chemical can look very different just because of the Incoterm. Here is what the common terms mean, who pays for what, and when the risk becomes yours.",
+    category: "Supply & Logistics",
+    published: "2026-12-30",
+    image: "tankerShip",
+    products: ["phenol", "methanol", "acetone", "formaldehyde", "paraformaldehyde"],
+    body: [
+      {
+        type: "p",
+        text: "**Short answer:** an Incoterm tells you two things. Who pays for each part of the journey, and the exact point where the risk of loss or damage moves from the seller to you. Under FOB you pay the sea freight and the risk is yours once the goods are on board. Under CIF the seller pays freight and basic insurance, but the risk is still yours from the same point. Under DDP the seller handles almost everything up to your door. Always compare quotes on the same term.",
+      },
+      {
+        type: "p",
+        text: "Incoterms are trade rules published by the International Chamber of Commerce (ICC). The current set is Incoterms 2020, with 11 rules. You don’t need all of them. Chemical buyers mostly see five or six. The rest of this guide covers those, in plain words.",
+      },
+      { type: "h2", text: "Why the term changes the price" },
+      {
+        type: "p",
+        text: "Say two suppliers quote you for 20 MT of [methanol](/products/methanol). One quote is FOB at a port in the Middle East. The other is CIF Nhava Sheva. The CIF price looks higher, but it already includes sea freight and insurance. The FOB price looks cheaper, but you still have to book a ship, pay the freight and arrange insurance. Until you put both on the same basis, you can’t tell which is cheaper.",
+      },
+      { type: "h2", text: "The common terms at a glance" },
+      {
+        type: "table",
+        head: ["Term", "Seller pays up to", "Risk passes to you", "Good to know"],
+        rows: [
+          ["EXW (Ex Works)", "Making the goods ready at their premises", "At the seller’s premises", "You handle loading, export and everything after"],
+          ["FCA (Free Carrier)", "Handing goods to your carrier at an agreed place", "At that handover", "ICC suggests it over FOB for containers"],
+          ["FOB (Free on Board)", "Loading on the ship at the port of shipment", "Once on board the ship", "Sea and inland waterway only"],
+          ["CFR (Cost and Freight)", "Sea freight to the destination port", "Once on board at the origin port", "You still need your own insurance"],
+          ["CIF (Cost, Insurance, Freight)", "Sea freight plus minimum insurance", "Once on board at the origin port", "Insurance is basic cover only"],
+          ["DAP (Delivered at Place)", "Transport to a named place, not unloaded", "At that place", "You handle import clearance and duty"],
+          ["DDP (Delivered Duty Paid)", "Everything, including import clearance and duty", "At the named place", "Rarely offered into India by foreign sellers"],
+        ],
+      },
+      { type: "h2", text: "FOB: you control the shipping" },
+      {
+        type: "p",
+        text: "Under FOB, the seller delivers the goods on board a ship that you have booked. From that moment, freight, insurance and risk are yours. Many large buyers prefer FOB because they get better freight rates through their own forwarder and can pick the shipping line.",
+      },
+      {
+        type: "p",
+        text: "One detail trips people up. FOB is a sea term. For goods packed in containers, which are often handed to the shipping line at a container yard before they reach the ship, the ICC recommends FCA instead, so that the risk point matches where the goods actually change hands.",
+      },
+      { type: "h2", text: "CFR and CIF: the seller books the ship" },
+      {
+        type: "p",
+        text: "With CFR and CIF, the seller arranges and pays the sea freight to your port. This is convenient if you don’t have a forwarder. But notice where the risk passes: on board the ship at the port of loading, not when it arrives in India. If the cargo is damaged at sea, it is your loss, and your claim is against the insurer.",
+      },
+      {
+        type: "p",
+        text: "That is why the insurance under CIF matters. The seller only has to buy minimum cover. Under Incoterms 2020 that means cover in line with Institute Cargo Clauses (C), for at least 110% of the contract value. For many chemicals, buyers ask for wider cover or arrange their own. Under CFR there is no insurance at all unless you buy it.",
+      },
+      { type: "h2", text: "DAP and DDP: delivered to your door" },
+      {
+        type: "p",
+        text: "Under DAP, the seller gets the goods to a named place, such as your factory, ready for unloading. You still clear the goods through customs and pay the duty. Under DDP, the seller also does the import clearance and pays the duties.",
+      },
+      {
+        type: "p",
+        text: "DDP sounds easy, but it is uncommon for imports into India from overseas sellers. Indian customs clearance needs an importer with an Importer Exporter Code (IEC), and the foreign seller usually doesn’t have one. Our [import checklist](/blog/how-to-import-chemicals-into-india-checklist) explains the IEC and the other steps.",
+      },
+      { type: "h2", text: "Buying within India: ex-works or FOR" },
+      {
+        type: "p",
+        text: "For domestic purchases, Indian buyers usually see two price bases. Ex-works, where you collect from the seller’s premises or arrange the truck yourself. And FOR destination, short for “free on road”, where the price includes delivery to your site. FOR is a local trade term, not one of the ICC Incoterms, so write down exactly what it includes: freight, loading, unloading and transit insurance.",
+      },
+      { type: "h2", text: "Which term should you pick?" },
+      {
+        type: "ul",
+        items: [
+          "**You have a good freight forwarder and regular volumes:** FOB for bulk liquids, FCA for containers.",
+          "**You buy now and then and want less to manage:** CIF or CFR, with your own insurance top-up.",
+          "**You want one landed price at your factory:** DAP, and handle customs through your broker.",
+          "**You buy from a supplier who already holds stock in India:** a delivered price, such as FOR your site, takes the import work off your hands.",
+        ],
+      },
+      { type: "h2", text: "Things chemical buyers should check" },
+      {
+        type: "ul",
+        items: [
+          "**Name the exact place.** “FOB Jebel Ali” or “CIF Nhava Sheva”, not just “FOB” or “CIF”.",
+          "**Say which version.** Write “Incoterms 2020” on the contract, so nobody uses an older version of the rules.",
+          "**Check the insurance.** For CIF, ask what cover is included. For FOB and CFR, arrange your own before the goods load.",
+          "**Plan for hazardous cargo.** Flammable or toxic chemicals need suitable packaging, labels and documents whatever the term. See [choosing packaging for industrial chemicals](/blog/choosing-packaging-for-industrial-chemicals).",
+          "**Add up the landed cost.** Product price, freight, insurance, port charges, customs duty, clearance and inland transport.",
+        ],
+      },
+      { type: "h2", text: "Frequently asked questions" },
+      { type: "h3", text: "What is the difference between CIF and CFR?" },
+      {
+        type: "p",
+        text: "Both include sea freight to your port. CIF also includes minimum insurance bought by the seller. CFR has no insurance, so you need to buy your own.",
+      },
+      { type: "h3", text: "Under CIF, who carries the risk at sea?" },
+      {
+        type: "p",
+        text: "You do. The risk passes to you once the goods are on board at the port of loading. The seller pays for insurance, but you are the one who claims on it if something goes wrong.",
+      },
+      { type: "h3", text: "Is FOB cheaper than CIF?" },
+      {
+        type: "p",
+        text: "The FOB price is lower because it leaves out freight and insurance. Whether it works out cheaper depends on the freight rate and insurance you can get yourself.",
+      },
+      { type: "h3", text: "Are Incoterms the law?" },
+      {
+        type: "p",
+        text: "No. They are standard rules that apply when the contract says so. They cover delivery, costs and risk, but not price, payment terms or who owns the goods. Those need their own clauses.",
+      },
+      { type: "h2", text: "Get a quote on the basis you need" },
+      {
+        type: "p",
+        text: "When you [send an enquiry](/contact), say the delivery point and the price basis you want, such as delivered to your site. It makes quotes easy to compare. Our guide on [how to request a quote](/blog/how-to-request-a-quote-for-industrial-chemicals) lists the other details to include, and our [sourcing and supply page](/sourcing-supply) explains how dispatch and delivery are coordinated.",
+      },
+    ],
+  },
+  {
     slug: "how-to-read-a-safety-data-sheet-sds",
     title: "How to Read a Safety Data Sheet (SDS) in Five Minutes",
     seoTitle: "How to Read a Safety Data Sheet (SDS)",
