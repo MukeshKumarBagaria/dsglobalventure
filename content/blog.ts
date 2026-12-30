@@ -32,6 +32,130 @@ export type BlogPost = {
 
 export const posts: BlogPost[] = [
   {
+    slug: "how-to-store-flammable-solvents-methanol-acetone",
+    title: "How to Store Methanol, Acetone and Other Flammable Solvents Safely",
+    seoTitle: "How to Store Flammable Solvents Safely",
+    description:
+      "Practical storage rules for methanol, acetone and other flammable solvents: location, earthing, bunding, segregation, fire safety and stock rotation.",
+    excerpt:
+      "Most solvent fires start during storage or transfer, not in the process. Here are the practical rules for keeping methanol, acetone and similar solvents safe on your site, plus a few notes for phenol, formaldehyde and paraformaldehyde.",
+    category: "Safety & Handling",
+    published: "2026-12-30",
+    image: "processPlant",
+    products: ["methanol", "acetone", "phenol", "formaldehyde", "paraformaldehyde"],
+    body: [
+      {
+        type: "p",
+        text: "**Short answer:** keep flammable solvents in closed, labelled containers, in a cool, well-ventilated area away from heat, sparks and oxidising chemicals. Stand them on a bunded floor that can hold a spill. Earth and bond containers when you transfer liquid. Keep the right extinguishers and a spill kit close by. And follow the safety data sheet and your local licensing rules, because they set the limits for your site.",
+      },
+      {
+        type: "p",
+        text: "[Methanol](/products/methanol) and [acetone](/products/acetone) are two of the most common solvents in Indian factories. Both catch fire easily. Both give off vapour that is heavier than air, so it can drift along the floor to a spark some distance away. A few simple habits remove most of the risk.",
+      },
+      { type: "h2", text: "Start with the safety data sheet" },
+      {
+        type: "p",
+        text: "Every solvent you buy should come with a safety data sheet (SDS). Section 7 covers handling and storage. Section 10 lists what the product must not be stored with. Section 9 gives the flash point. Read those three before you decide where the drums go. Our guide on [how to read a safety data sheet](/blog/how-to-read-a-safety-data-sheet-sds) shows where to find each one.",
+      },
+      { type: "h2", text: "Choose the right place" },
+      {
+        type: "ul",
+        items: [
+          "**Cool and shaded.** Keep drums out of direct sun. Heat raises vapour pressure, and drums can bulge or leak.",
+          "**Well ventilated.** Good airflow stops vapour building up. Low-level ventilation matters because the vapour sinks.",
+          "**Away from ignition sources.** No welding, grinding, open flames, smoking or ordinary electrical fittings nearby. In areas where vapour may be present, use electrical equipment rated for that hazardous area.",
+          "**Separate from the main building** where you can, or in a dedicated fire-rated store.",
+          "**Easy to reach for fire services,** with clear access and exits.",
+        ],
+      },
+      { type: "h2", text: "Use bunding to catch spills" },
+      {
+        type: "p",
+        text: "Stand drums and IBCs on a bunded floor or spill pallets. A bund is a low wall or tray that holds a leak in one place instead of letting it run into drains or soil. A common rule of thumb is to size it to hold more than the largest container in it. Keep the bund clean and dry, and don’t let rainwater collect in an outdoor bund, or it will overflow when you need it.",
+      },
+      { type: "h2", text: "Keep incompatible chemicals apart" },
+      {
+        type: "p",
+        text: "Flammable solvents must not sit next to oxidising chemicals, such as peroxides, nitrates or chlorine-based products. Together they can start or feed a fire. Section 10 of each SDS lists what to avoid. A simple way to manage it is to give each hazard group its own marked area or store, with space between them.",
+      },
+      { type: "h2", text: "Earth and bond when you transfer" },
+      {
+        type: "p",
+        text: "Pouring or pumping a solvent can build up static electricity. A static spark is enough to ignite the vapour. So when you move liquid from a drum or tanker:",
+      },
+      {
+        type: "ol",
+        items: [
+          "**Earth the container** you are pumping from, and bond it to the container you are filling with an earthing clamp and cable.",
+          "**Use metal or approved conductive equipment,** not ordinary plastic funnels and buckets.",
+          "**Pump slowly at first,** especially into an empty container.",
+          "**Close containers** straight after use. An open drum keeps giving off vapour.",
+        ],
+      },
+      {
+        type: "p",
+        text: "For road tankers, the same idea applies at a larger scale: the vehicle should be earthed before the hose is connected, and unloading should follow a written procedure.",
+      },
+      { type: "h2", text: "Be ready for a fire or spill" },
+      {
+        type: "ul",
+        items: [
+          "**Pick the right extinguishers.** Check section 5 of the SDS. For methanol and other water-soluble solvents, ordinary foam breaks down, so alcohol-resistant foam is often specified. Dry powder and CO2 are also common for small fires.",
+          "**Know that a methanol flame can be hard to see** in daylight. Train staff to treat any methanol spill as a fire risk, even if they see no flame.",
+          "**Keep a spill kit** with absorbent pads or granules, a drain cover and protective gloves near the store.",
+          "**Put up signs:** “Flammable liquids”, “No smoking”, and the emergency contact number.",
+          "**Train the people** who work there, and walk through what to do in a spill at least once.",
+        ],
+      },
+      { type: "h2", text: "Labels, stock and paperwork" },
+      {
+        type: "ul",
+        items: [
+          "**Keep the original labels** on every drum and IBC. If you decant into smaller containers, label those too.",
+          "**Use first in, first out.** Older stock goes first. Check the batch number against the [certificate of analysis](/blog/how-to-read-a-certificate-of-analysis).",
+          "**Keep the SDS** in the store and with your safety officer.",
+          "**Check your licence.** Storing flammable liquids above certain quantities can need a licence from PESO or your state authority. Your safety consultant can confirm the limits for your site.",
+        ],
+      },
+      { type: "h2", text: "Notes for other common resin chemicals" },
+      {
+        type: "table",
+        head: ["Product", "What to watch in storage"],
+        rows: [
+          ["[Phenol](/products/phenol)", "Toxic and corrosive to skin. Keep containers tightly closed; it picks up moisture and can discolour with air and light."],
+          ["[Formaldehyde solution](/products/formaldehyde)", "Keep within the storage temperature range on the SDS. If it gets too cold, solids can form."],
+          ["[Paraformaldehyde](/products/paraformaldehyde)", "A flammable solid. Keep bags closed and dry, away from heat and ignition sources."],
+        ],
+      },
+      { type: "h2", text: "Frequently asked questions" },
+      { type: "h3", text: "Can methanol and acetone be stored together?" },
+      {
+        type: "p",
+        text: "They are both flammable liquids, so they usually share the same type of store. What matters is keeping them away from oxidisers and other incompatible products listed in each SDS, and staying within the quantity your store and licence allow.",
+      },
+      { type: "h3", text: "Can solvent drums be stored outdoors?" },
+      {
+        type: "p",
+        text: "Often, yes, under a roof or shade, on a bund, and away from buildings and ignition sources. Avoid direct sun and standing water, and keep the area secure.",
+      },
+      { type: "h3", text: "How much solvent can we store without a licence?" },
+      {
+        type: "p",
+        text: "It depends on the product, the quantity and the type of store, and the limits are set by the rules that apply to your site. Ask PESO, your state authority or your safety consultant before you increase stock levels.",
+      },
+      { type: "h3", text: "Do IBCs need the same care as drums?" },
+      {
+        type: "p",
+        text: "Yes, and more, because one IBC holds about five drums of liquid. Earth it during transfer, keep it on a bund that can hold its contents, and check the valve for leaks.",
+      },
+      { type: "h2", text: "Plan supply around your storage" },
+      {
+        type: "p",
+        text: "The safest stock level is the one your store can handle. When you [send an enquiry](/contact), tell us your storage set-up and how often you want deliveries, so the pack size and dispatch plan fit your site. Our guide to [choosing packaging](/blog/choosing-packaging-for-industrial-chemicals) can help you decide between drums, IBCs and bulk.",
+      },
+    ],
+  },
+  {
     slug: "incoterms-fob-cif-ddp-chemical-buyers",
     title: "FOB, CIF or DDP? Incoterms Explained for Chemical Buyers",
     seoTitle: "Incoterms for Chemical Buyers: FOB, CIF, DDP",
