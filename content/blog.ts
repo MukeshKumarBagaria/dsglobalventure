@@ -32,6 +32,148 @@ export type BlogPost = {
 
 export const posts: BlogPost[] = [
   {
+    slug: "how-to-check-a-chemical-supplier-before-your-first-order",
+    title: "How to Check a Chemical Supplier Before Your First Order",
+    seoTitle: "How to Check a Chemical Supplier in India",
+    description:
+      "Simple checks before you pay a new chemical supplier: GSTIN, documents, a sample, the bank account name, references and red flags to watch for.",
+    excerpt:
+      "A first order with a new supplier is where most buying problems start: wrong grade, late material, or money paid to the wrong account. These checks take an hour or two and save a lot of trouble.",
+    category: "Buying Guide",
+    published: "2026-12-31",
+    image: "tankerTrucks",
+    products: ["phenol", "methanol", "acetone", "formaldehyde", "paraformaldehyde"],
+    body: [
+      {
+        type: "p",
+        text: "**Short answer:** before you pay a new supplier, check four things. That the business is real and registered. That the documents match the product you asked for. That the material works, ideally through a sample or a small first lot. And that the bank account you are paying belongs to the same business. Most problems with a first order fail at least one of these.",
+      },
+      {
+        type: "p",
+        text: "None of this is about distrust. Good suppliers expect these questions and answer them quickly. In fact, how a supplier handles them tells you a lot about how they will handle your orders later.",
+      },
+      { type: "h2", text: "1. Check that the business is registered" },
+      {
+        type: "p",
+        text: "Ask for the supplier’s GSTIN, the 15-character GST number on their invoices. You can look it up yourself on the government GST portal, using its search-taxpayer option. Check three things there: the legal name, the state of registration, and that the status shows as active.",
+      },
+      {
+        type: "ul",
+        items: [
+          "**The name should match** the name on the quote, the invoice and the bank account.",
+          "**The address should make sense** for a business that trades chemicals.",
+          "**For imports,** a supplier who imports directly should also hold an Importer Exporter Code (IEC). See our [import checklist](/blog/how-to-import-chemicals-into-india-checklist) for what that involves.",
+        ],
+      },
+      { type: "h2", text: "2. Ask for the documents before you pay" },
+      {
+        type: "p",
+        text: "A supplier who has the product should be able to share its documents before the order, not after. Ask for:",
+      },
+      {
+        type: "ul",
+        items: [
+          "**A specification sheet** for the grade you want.",
+          "**A recent certificate of analysis (COA)** for that grade. Read it with our guide on [how to read a COA](/blog/how-to-read-a-certificate-of-analysis).",
+          "**The safety data sheet (SDS).** Check that the product name and concentration match. Our [SDS guide](/blog/how-to-read-a-safety-data-sheet-sds) shows what to look for.",
+        ],
+      },
+      {
+        type: "p",
+        text: "Look for consistency. The product name, CAS number and grade should be the same on all three documents and on the quote. If one says 99.5% and another says 99%, ask why before you go further.",
+      },
+      { type: "h2", text: "3. Test the material" },
+      {
+        type: "p",
+        text: "For a product that matters to your process, ask for a sample if the supplier can provide one, and run it through your own tests or a trial batch. If a sample isn’t possible, start with a smaller first order rather than a full load. It costs a little more per kilo, but it is cheap insurance.",
+      },
+      {
+        type: "p",
+        text: "When the material arrives, match the batch number on the packaging with the COA, and keep a retained sample from the delivery. If anything goes wrong later, that sample is your evidence.",
+      },
+      { type: "h2", text: "4. Check who you are paying" },
+      {
+        type: "p",
+        text: "This is the step that matters most, and the one most often skipped. Before the first payment:",
+      },
+      {
+        type: "ol",
+        items: [
+          "**Get the bank details on the supplier’s letterhead or invoice,** not just in a chat message.",
+          "**Check that the account name matches** the GST-registered business name. A personal account, or a different company, is a reason to stop and ask.",
+          "**Confirm the details by phone** on a number you already know, not one given in the same message.",
+          "**Treat any change in bank details as suspicious.** If an email or message says the supplier has a “new account”, call them on the number you used before and confirm it before paying anything.",
+        ],
+      },
+      {
+        type: "p",
+        text: "Fraudsters often copy a real supplier’s name, logo and email style, then send their own bank details. A two-minute phone call stops most of these attempts.",
+      },
+      { type: "h2", text: "5. Ask for a reference or visit" },
+      {
+        type: "p",
+        text: "For a large or regular order, ask the supplier for a reference: another buyer you can speak to. If you are nearby, a visit to their office or warehouse helps too. You learn a lot from how the stock is stored and handled.",
+      },
+      { type: "h2", text: "Red flags to watch for" },
+      {
+        type: "ul",
+        items: [
+          "**A price far below the market** with no clear reason.",
+          "**Pressure to pay fast,** such as “price valid only today” or “stock almost gone”.",
+          "**Full payment in advance** for a large first order, with no documents shared.",
+          "**No GSTIN,** or a GSTIN that doesn’t match the business name.",
+          "**Documents that don’t agree** with each other, or a COA with no batch number.",
+          "**Only a mobile number and a free email address,** with no business address.",
+          "**Bank details that change** between the quote and the invoice.",
+        ],
+      },
+      {
+        type: "p",
+        text: "One red flag doesn’t prove fraud. Two or three together are a good reason to walk away.",
+      },
+      { type: "h2", text: "A simple first-order checklist" },
+      {
+        type: "table",
+        head: ["Check", "How", "Done?"],
+        rows: [
+          ["GSTIN active and name matches", "GST portal, search taxpayer", "☐"],
+          ["Spec sheet, COA and SDS received", "Ask before paying", "☐"],
+          ["Documents agree with each other", "Name, CAS, grade, concentration", "☐"],
+          ["Sample or small first lot tested", "Your lab or a trial batch", "☐"],
+          ["Bank account name matches GST name", "Invoice or letterhead", "☐"],
+          ["Bank details confirmed by phone", "Known number, not the email’s", "☐"],
+          ["Batch number on delivery matches COA", "On arrival", "☐"],
+        ],
+      },
+      { type: "h2", text: "Frequently asked questions" },
+      { type: "h3", text: "How do I check a GST number?" },
+      {
+        type: "p",
+        text: "Use the search-taxpayer option on the official GST portal. Enter the GSTIN and check that the legal name, state and status match what the supplier told you.",
+      },
+      { type: "h3", text: "Is it normal to pay in advance?" },
+      {
+        type: "p",
+        text: "Advance payment is common in the chemical trade, especially for new buyers. What matters is that you pay a verified business, into an account in its own name, after you have the documents.",
+      },
+      { type: "h3", text: "What if the supplier won’t share documents before the order?" },
+      {
+        type: "p",
+        text: "A specification sheet and an SDS are normally easy to share. If a supplier refuses both, treat it as a warning sign.",
+      },
+      { type: "h3", text: "What should I do if I get an email saying the bank account has changed?" },
+      {
+        type: "p",
+        text: "Don’t pay. Call the supplier on the number you already have and confirm. Then tell your accounts team, so nobody pays the new account by mistake.",
+      },
+      { type: "h2", text: "Start with a clear enquiry" },
+      {
+        type: "p",
+        text: "A complete enquiry makes every one of these checks easier. Our guide on [how to request a quote](/blog/how-to-request-a-quote-for-industrial-chemicals) lists what to include. When you [contact us](/contact), ask for the documents you need, and see our [quality page](/quality) for how documentation is coordinated with each supply.",
+      },
+    ],
+  },
+  {
     slug: "how-to-store-flammable-solvents-methanol-acetone",
     title: "How to Store Methanol, Acetone and Other Flammable Solvents Safely",
     seoTitle: "How to Store Flammable Solvents Safely",
